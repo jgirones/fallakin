@@ -25,7 +25,9 @@ describe('Web de Fallakin', () => {
             expect(document.getElementById(id)).toBeInTheDocument();
         }
         const demo = screen.getAllByRole('link', {name: /Pide una demo/})[0];
-        expect(demo.getAttribute('href')).toMatch(/^mailto:.+\?subject=/);
+        expect(demo.getAttribute('href')).toBe('#contact');
+        expect(screen.getByRole('form', {name: es.form.title})).toBeInTheDocument();
+        expect(document.body.textContent).not.toMatch(/NFC|pulsera/i);
         expect(screen.getAllByRole('heading', {level: 3, name: es.features.items[0].title})).toHaveLength(1);
     });
 

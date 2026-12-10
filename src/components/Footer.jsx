@@ -1,10 +1,11 @@
 import Box from '@mui/material/Box';
+import Button from '@mui/material/Button';
 import Container from '@mui/material/Container';
 import Link from '@mui/material/Link';
 import Stack from '@mui/material/Stack';
 import Typography from '@mui/material/Typography';
 import {useLanguage} from '../i18n/LanguageContext';
-import {contactEmail} from '../config';
+import {DEMO_ANCHOR} from '../config';
 import {brand} from '../theme';
 import Logo from '../brand/Logo';
 import {SECTIONS} from '../sections';
@@ -34,8 +35,9 @@ export default function Footer() {
                     </Box>
                     <Box>
                         <Typography component="h2" sx={heading}>{f.contact}</Typography>
-                        <Link href={`mailto:${contactEmail}`} sx={{display: 'block', color: 'rgba(255,255,255,0.82)'}}>{contactEmail}</Link>
-                        <LanguageSwitch inverse sx={{mt: 2.5}}/>
+                        <Typography sx={{color: 'rgba(255,255,255,0.72)', fontSize: 15, maxWidth: 280}}>{f.contactText}</Typography>
+                        <Button variant="contained" href={DEMO_ANCHOR} sx={{mt: 2}}>{t.nav.demo}</Button>
+                        <Box sx={{mt: 2.5}}><LanguageSwitch inverse/></Box>
                     </Box>
                 </Box>
                 <Typography sx={{mt: 6, pt: 3, borderTop: '1px solid rgba(255,255,255,0.1)', fontSize: 13, color: 'rgba(255,255,255,0.5)'}}>

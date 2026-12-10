@@ -17,7 +17,7 @@ import Logo from '../brand/Logo';
 import {useLanguage} from '../i18n/LanguageContext';
 import {SECTIONS} from '../sections';
 import LanguageSwitch from './LanguageSwitch';
-import {demoHref} from '../config';
+import {DEMO_ANCHOR} from '../config';
 
 /** Cabecera fija: logotipo, secciones, idioma y llamada a la acción; en el móvil, menú lateral. */
 export default function NavBar() {
@@ -53,7 +53,7 @@ export default function NavBar() {
                     </Stack>
                     <Stack direction="row" spacing={1.5} sx={{alignItems: 'center', ml: {xs: 'auto', md: 0}}}>
                         <LanguageSwitch sx={{display: {xs: 'none', sm: 'inline-flex'}}}/>
-                        <Button variant="contained" href={demoHref(t.cta.subject)} sx={{display: {xs: 'none', sm: 'inline-flex'}}}>
+                        <Button variant="contained" href={DEMO_ANCHOR} sx={{display: {xs: 'none', sm: 'inline-flex'}}}>
                             {t.nav.demo}
                         </Button>
                         <IconButton aria-label={t.nav.menu} onClick={() => setOpen(true)} sx={{display: {md: 'none'}}}>
@@ -76,7 +76,7 @@ export default function NavBar() {
                     ))}
                 </List>
                 <LanguageSwitch sx={{my: 2, alignSelf: 'flex-start'}}/>
-                <Button variant="contained" size="large" href={demoHref(t.cta.subject)}>{t.nav.demo}</Button>
+                <Button variant="contained" size="large" href={DEMO_ANCHOR} onClick={() => setOpen(false)}>{t.nav.demo}</Button>
             </Drawer>
         </AppBar>
     );
