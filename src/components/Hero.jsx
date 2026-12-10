@@ -6,7 +6,7 @@ import Typography from '@mui/material/Typography';
 import CheckRoundedIcon from '@mui/icons-material/CheckRounded';
 import ArrowForwardRoundedIcon from '@mui/icons-material/ArrowForwardRounded';
 import {useLanguage} from '../i18n/LanguageContext';
-import {demoHref} from '../config';
+import {DEMO_ANCHOR} from '../config';
 import {brand} from '../theme';
 import DashboardMock from './mockups/DashboardMock';
 import PhoneMock from './mockups/PhoneMock';
@@ -44,7 +44,7 @@ export default function Hero() {
                             {h.subtitle}
                         </Typography>
                         <Stack direction={{xs: 'column', sm: 'row'}} spacing={1.5} sx={{mt: 4}}>
-                            <Button variant="contained" size="large" href={demoHref(t.cta.subject)} endIcon={<ArrowForwardRoundedIcon/>}>
+                            <Button variant="contained" size="large" href={DEMO_ANCHOR} endIcon={<ArrowForwardRoundedIcon/>}>
                                 {h.primary}
                             </Button>
                             <Button variant="outlined" size="large" href="#features" color="inherit" sx={{borderColor: 'divider', bgcolor: '#fff'}}>

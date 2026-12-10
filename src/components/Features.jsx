@@ -7,7 +7,7 @@ import AutorenewRoundedIcon from '@mui/icons-material/AutorenewRounded';
 import ReceiptLongRoundedIcon from '@mui/icons-material/ReceiptLongRounded';
 import RestaurantRoundedIcon from '@mui/icons-material/RestaurantRounded';
 import EventSeatRoundedIcon from '@mui/icons-material/EventSeatRounded';
-import NfcRoundedIcon from '@mui/icons-material/NfcRounded';
+import AccountBalanceWalletRoundedIcon from '@mui/icons-material/AccountBalanceWalletRounded';
 import StorefrontRoundedIcon from '@mui/icons-material/StorefrontRounded';
 import ConfirmationNumberRoundedIcon from '@mui/icons-material/ConfirmationNumberRounded';
 import AccountBalanceRoundedIcon from '@mui/icons-material/AccountBalanceRounded';
@@ -25,7 +25,7 @@ const ICONS = {
     fees: ReceiptLongRoundedIcon,
     events: RestaurantRoundedIcon,
     tickets: EventSeatRoundedIcon,
-    wallet: NfcRoundedIcon,
+    wallet: AccountBalanceWalletRoundedIcon,
     store: StorefrontRoundedIcon,
     lottery: ConfirmationNumberRoundedIcon,
     banking: AccountBalanceRoundedIcon,

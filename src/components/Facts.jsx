@@ -4,7 +4,7 @@ import Typography from '@mui/material/Typography';
 import {useLanguage} from '../i18n/LanguageContext';
 import {brand} from '../theme';
 
-/** Franja oscura con lo esencial: pagos, remesas, pulseras e idiomas. */
+/** Franja oscura con lo esencial: pagos, remesas, códigos QR e idiomas. */
 export default function Facts() {
     const {t} = useLanguage();
     return (

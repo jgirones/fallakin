@@ -1,0 +1,6 @@
+# Apache: de esta carpeta solo se sirve contact.php. La configuración, las dependencias y las pruebas no son
+# accesibles desde la web (en Nginx, configura lo mismo en el servidor).
+Require all denied
+<Files "contact.php">
+    Require all granted
+</Files>

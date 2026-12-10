@@ -12,7 +12,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "lint": "eslint .",
-    "test": "vitest run"
+    "test": "vitest run",
+    "api": "php -S 127.0.0.1:8080 -t api",
+    "test:api": "cd api && composer test"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",

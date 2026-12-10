@@ -1,7 +1,9 @@
 /**
- * Datos de contacto de la web. El correo se puede fijar al compilar con VITE_CONTACT_EMAIL
- * (por ejemplo en un fichero .env.local); si no, se usa este por defecto.
+ * Adónde se envía el formulario de «Pide una demo»: el script PHP de `api/` (PHPMailer), publicado junto a la web
+ * en /api/contact.php. Si se publica en otra dirección o en otro dominio, se cambia al compilar con
+ * VITE_CONTACT_FORM_URL (por ejemplo en un fichero .env.local).
  */
-export const contactEmail = import.meta.env.VITE_CONTACT_EMAIL || 'hola@fallakin.com';
+export const contactFormUrl = import.meta.env.VITE_CONTACT_FORM_URL || '/api/contact.php';
 
-export const demoHref = (subject) => `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}`;
+/** Ancla de la sección del formulario: los botones «Pide una demo» llevan aquí. */
+export const DEMO_ANCHOR = '#contact';
